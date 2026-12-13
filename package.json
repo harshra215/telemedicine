@@ -1,0 +1,25 @@
+{
+  "name": "teleconsultation-portal",
+  "version": "1.0.0",
+  "description": "DocConnect — Teleconsultation and Online Consultation Portal",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run patient\" \"npm run doctor\"",
+    "server":  "nodemon server/index.js",
+    "patient": "cd client && set PORT=3001 && npm start",
+    "doctor":  "cd client && set PORT=3000 && npm start",
+    "install-all": "npm install && cd client && npm install"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "concurrently": "^8.2.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "nodemon": "^3.0.2",
+    "socket.io": "^4.6.1",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
